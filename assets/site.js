@@ -1,5 +1,6 @@
 // Wright Board's website: the live board, the scroll motion, copy buttons and the
-// download button that knows the visitor's computer. No trackers, no requests.
+// download button that knows the visitor's computer. It sends nothing anywhere;
+// visits are counted by GoatCounter, loaded separately in index.html.
 (() => {
   "use strict";
   const root = document.documentElement;
