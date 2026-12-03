@@ -5,9 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Wright Board: a whiteboard your coding agents can draw on</title>
 <meta name="description" content="Wright Board is a free whiteboard app for Mac, Windows and Linux. You draw with the mouse; Claude Code draws through MCP on the same board, and every change it makes is signed and can be undone.">
-<meta name="color-scheme" content="light dark">
-<meta name="theme-color" content="#fcfcfd" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#0a0a0a" media="(prefers-color-scheme: dark)">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#fcfcfd">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; font-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta property="og:title" content="Wright Board">
@@ -148,7 +147,6 @@
   </div>
   <figure class="watch-film frame">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/img/demo-dark.gif">
       <img src="assets/img/demo-light.gif" width="860" height="484" loading="lazy" decoding="async" alt="A board fills by itself: a title, then boxes joined by arrows, a yellow question with a yes and a no way, a dashed arrow back, a small table, and two notes. A pointer named seed-shop session moves to each new part.">
     </picture>
     <figcaption>A session draws an order flow in six changes. Each one is signed, and each can be undone. The shop is made up.</figcaption>
@@ -159,7 +157,6 @@
 <section class="signed" aria-labelledby="signed-title">
   <figure class="signed-pic frame tilt">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/img/tour-changes-dark.png">
       <img src="assets/img/tour-changes-light.png" width="1200" height="760" loading="lazy" decoding="async" alt="The changes panel over a flow board. Seven changes by seed-shop session, each with an Undo button, and Undo all 7 at the top.">
     </picture>
   </figure>
@@ -180,21 +177,18 @@
   <div class="tour-row">
     <figure class="tour-card frame">
       <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="assets/img/tour-plan-dark.png">
         <img src="assets/img/tour-plan-light.png" width="1200" height="760" loading="lazy" decoding="async" alt="A board with a kanban of three columns, Next, Doing and Done, above a timeline of four coloured bars.">
       </picture>
       <figcaption><b>Plan.</b> Work by state, then the dates, on one board.</figcaption>
     </figure>
     <figure class="tour-card frame">
       <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="assets/img/tour-ideas-dark.png">
         <img src="assets/img/tour-ideas-light.png" width="1200" height="760" loading="lazy" decoding="async" alt="A board with a two by two matrix, a tree of parts, and a vote with three options.">
       </picture>
       <figcaption><b>Decide.</b> Two by two, a tree, and a vote.</figcaption>
     </figure>
     <figure class="tour-card frame">
       <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="assets/img/tour-chart-dark.png">
         <img src="assets/img/tour-chart-light.png" width="1200" height="760" loading="lazy" decoding="async" alt="A sequence diagram on a board: Buyer, Shop, Stock and Post, with an in stock part and a sold out part.">
       </picture>
       <figcaption><b>Explain.</b> A Mermaid diagram, drawn on the board.</figcaption>

@@ -1,5 +1,5 @@
 /* Wright Board's website. Colours, type, spaces and timings come from the app's own tokens
-   (wrightboard/web/tokens.css); light and dark follow the visitor's computer. */
+   (wrightboard/web/tokens.css); the site is always light. */
 
 @font-face {
   font-family: "Inter";
@@ -17,7 +17,7 @@
 }
 
 :root {
-  color-scheme: light dark;
+  color-scheme: light;
 
   /* neutral ramp, from the app */
   --n-1: light-dark(oklch(0.992 0.0005 255), oklch(0.145 0.0005 255));
