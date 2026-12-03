@@ -1,0 +1,322 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wright Board: a whiteboard your coding agents can draw on</title>
+<meta name="description" content="Wright Board is a free whiteboard app for Mac, Windows and Linux. You draw with the mouse; Claude Code draws through MCP on the same board, and every change it makes is signed and can be undone.">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#fcfcfd" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0a0a0a" media="(prefers-color-scheme: dark)">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; font-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta property="og:title" content="Wright Board">
+<meta property="og:description" content="A whiteboard your coding agents can draw on. Free for Mac, Windows and Linux.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://rafsunsheikh.github.io/wright-board-app/assets/img/tour-changes-light.png">
+<meta property="og:url" content="https://rafsunsheikh.github.io/wright-board-app/">
+<link rel="canonical" href="https://rafsunsheikh.github.io/wright-board-app/">
+<link rel="icon" href="assets/img/mark.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/site.css">
+<script src="assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the page</a>
+
+<header class="top" id="top">
+  <a class="brand" href="#top" aria-label="Wright Board, back to the top">
+    <svg class="mark" viewBox="100 100 824 824" aria-hidden="true"><use href="#logo-mark"/></svg>
+    <span>Wright Board</span>
+  </a>
+  <nav aria-label="On this page">
+    <a href="#watch">Watch</a>
+    <a href="#tour">Tour</a>
+    <a href="#install">Install</a>
+    <a href="#download" class="btn btn-solid btn-small">Download</a>
+  </nav>
+</header>
+
+<main id="main">
+
+<!-- Hero: the live board -->
+<section class="hero" aria-labelledby="hero-title">
+  <div class="hero-text">
+    <h1 id="hero-title" class="reveal-words">A whiteboard your coding agents can&nbsp;draw&nbsp;on.</h1>
+    <p class="lede">You draw with the mouse. Claude Code draws through MCP, on the same board, while you watch. Every change an agent makes carries its name and can be undone.</p>
+    <div class="cta">
+      <a class="btn btn-solid" href="https://github.com/rafsunsheikh/wright-board-app/releases/latest" data-os-button>
+        <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v10m0 0-4-4m4 4 4-4M4 16h12"/></svg>
+        <span data-os-label>Download Wright Board</span>
+      </a>
+      <a class="btn" href="#watch">See it draw</a>
+    </div>
+    <p class="fine">Free. Mac, Windows and Linux. Boards stay on your computer.</p>
+  </div>
+
+  <figure class="live" aria-label="A live example: a session draws sign-up steps on a board, one signed change at a time">
+    <div class="window">
+      <div class="window-bar">
+        <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span class="window-title">Sign-up steps</span>
+        <span class="window-tag">Made by agents</span>
+      </div>
+      <div class="window-body">
+        <div class="ask" aria-hidden="true"><span class="ask-who">garden-app</span><span class="ask-text" data-ask>On wright-board, draw our sign-up steps on a new board.</span></div>
+        <svg class="board" viewBox="0 0 640 400" role="img" aria-labelledby="board-desc">
+          <desc id="board-desc">A flow: Enter email, then a question Email known? Yes leads to Sign in. No leads to Send a code, then Enter the code, then Welcome. A yellow note says codes last ten minutes.</desc>
+          <defs>
+            <marker id="tip" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1 9 5 1 9" class="tip"/></marker>
+          </defs>
+          <g data-step="1" class="it">
+            <text x="32" y="44" class="b-title">Sign-up steps</text>
+          </g>
+          <g data-step="2" class="it">
+            <rect x="32" y="84" width="132" height="56" rx="8" class="b-box"/>
+            <text x="98" y="117" class="b-label">Enter email</text>
+          </g>
+          <g data-step="3" class="it">
+            <path pathLength="1" d="M164 112H222" class="b-line" marker-end="url(#tip)"/>
+            <path d="M296 72 362 112 296 152 230 112Z" class="b-ask"/>
+            <text x="296" y="117" class="b-label">Email known?</text>
+          </g>
+          <g data-step="4" class="it">
+            <path pathLength="1" d="M362 112H444" class="b-line" marker-end="url(#tip)"/>
+            <text x="403" y="102" class="b-small">yes</text>
+            <rect x="452" y="84" width="132" height="56" rx="8" class="b-box b-done"/>
+            <text x="518" y="117" class="b-label">Sign in</text>
+          </g>
+          <g data-step="5" class="it">
+            <path pathLength="1" d="M296 152V214" class="b-line" marker-end="url(#tip)"/>
+            <text x="306" y="188" class="b-small b-left">no</text>
+            <rect x="230" y="222" width="132" height="56" rx="8" class="b-box"/>
+            <text x="296" y="255" class="b-label">Send a code</text>
+            <path pathLength="1" d="M230 250H172" class="b-line" marker-end="url(#tip)"/>
+            <rect x="32" y="222" width="132" height="56" rx="8" class="b-box"/>
+            <text x="98" y="255" class="b-label">Enter the code</text>
+          </g>
+          <g data-step="6" class="it">
+            <path pathLength="1" d="M98 278V320Q98 340 118 340H444" class="b-line" marker-end="url(#tip)"/>
+            <rect x="452" y="312" width="132" height="56" rx="8" class="b-box b-done"/>
+            <text x="518" y="345" class="b-label">Welcome</text>
+            <path d="M518 312V148" class="b-line b-dash" marker-end="url(#tip)"/>
+          </g>
+          <g data-step="7" class="it it-note">
+            <rect x="424" y="196" width="128" height="80" rx="4" class="b-note"/>
+            <text x="436" y="224" class="b-note-text">Codes last</text>
+            <text x="436" y="244" class="b-note-text">ten minutes.</text>
+          </g>
+          <g class="cursor" aria-hidden="true">
+            <path d="M0 0 0 17 5 13 8 20 11 19 8 12 14 12Z" class="cursor-arrow"/>
+            <rect x="12" y="18" width="134" height="22" rx="4" class="cursor-tag"/>
+            <text x="20" y="33" class="cursor-name">garden-app session</text>
+          </g>
+        </svg>
+      </div>
+    </div>
+    <div class="changes" aria-label="Changes on this board">
+      <div class="changes-head">
+        <span>Changes</span>
+        <button type="button" class="link-btn" data-replay>Draw again</button>
+      </div>
+      <ol class="changes-list" data-changes aria-live="polite"></ol>
+    </div>
+    <figcaption class="live-cap">Try it: press Undo on any change. On the real app it works the same way.</figcaption>
+  </figure>
+</section>
+
+<div class="joint" aria-hidden="true"><svg viewBox="0 0 40 120"><path pathLength="1" d="M20 0V108" class="joint-line"/><path d="M12 100 20 112 28 100" class="joint-tip"/></svg></div>
+
+<!-- Counts -->
+<section class="counts" aria-label="What a board can hold">
+  <p>
+    <span class="count"><b data-count="40">40</b> kinds of item,</span>
+    <span class="count"><b data-count="21">21</b> shapes</span>
+    <span class="count">and <b data-count="14">14</b> tools for agents.</span>
+  </p>
+  <p class="counts-sub">Shapes, arrows, tables, kanban boards, timelines, trees, votes, frames, images and Mermaid diagrams.</p>
+</section>
+
+<div class="joint" aria-hidden="true"><svg viewBox="0 0 40 120"><path pathLength="1" d="M20 0V108" class="joint-line"/><path d="M12 100 20 112 28 100" class="joint-tip"/></svg></div>
+
+<!-- Watch -->
+<section class="watch" id="watch" aria-labelledby="watch-title">
+  <div class="watch-text">
+    <h2 id="watch-title">Ask once. Watch it appear.</h2>
+    <p>In any Claude Code session, say <q>On wright-board, draw our sign-up steps on a new board.</q> A board opens with the steps as boxes and arrows. You can move, edit or undo any of it.</p>
+    <p class="muted">Wright Board opens by itself when a session needs it.</p>
+  </div>
+  <figure class="watch-film frame">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/img/demo-dark.gif">
+      <img src="assets/img/demo-light.gif" width="860" height="484" loading="lazy" decoding="async" alt="A board fills by itself: a title, then boxes joined by arrows, a yellow question with a yes and a no way, a dashed arrow back, a small table, and two notes. A pointer named seed-shop session moves to each new part.">
+    </picture>
+    <figcaption>A session draws an order flow in six changes. Each one is signed, and each can be undone. The shop is made up.</figcaption>
+  </figure>
+</section>
+
+<!-- Signed changes -->
+<section class="signed" aria-labelledby="signed-title">
+  <figure class="signed-pic frame tilt">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/img/tour-changes-dark.png">
+      <img src="assets/img/tour-changes-light.png" width="1200" height="760" loading="lazy" decoding="async" alt="The changes panel over a flow board. Seven changes by seed-shop session, each with an Undo button, and Undo all 7 at the top.">
+    </picture>
+  </figure>
+  <div class="signed-text">
+    <h2 id="signed-title">Every change is signed.</h2>
+    <p>Each change shows which session made it. Take back one change, or all of a session's changes at once.</p>
+    <ul class="ticks">
+      <li>Signed with the session's folder, for example <code>garden-app session</code>.</li>
+      <li>Undo any change by its number, even from another session.</li>
+      <li>A deleted board is kept for 30 days.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- Tour -->
+<section class="tour" id="tour" aria-labelledby="tour-title">
+  <h2 id="tour-title">Plan it, decide it, explain it.</h2>
+  <div class="tour-row">
+    <figure class="tour-card frame">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="assets/img/tour-plan-dark.png">
+        <img src="assets/img/tour-plan-light.png" width="1200" height="760" loading="lazy" decoding="async" alt="A board with a kanban of three columns, Next, Doing and Done, above a timeline of four coloured bars.">
+      </picture>
+      <figcaption><b>Plan.</b> Work by state, then the dates, on one board.</figcaption>
+    </figure>
+    <figure class="tour-card frame">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="assets/img/tour-ideas-dark.png">
+        <img src="assets/img/tour-ideas-light.png" width="1200" height="760" loading="lazy" decoding="async" alt="A board with a two by two matrix, a tree of parts, and a vote with three options.">
+      </picture>
+      <figcaption><b>Decide.</b> Two by two, a tree, and a vote.</figcaption>
+    </figure>
+    <figure class="tour-card frame">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="assets/img/tour-chart-dark.png">
+        <img src="assets/img/tour-chart-light.png" width="1200" height="760" loading="lazy" decoding="async" alt="A sequence diagram on a board: Buyer, Shop, Stock and Post, with an in stock part and a sold out part.">
+      </picture>
+      <figcaption><b>Explain.</b> A Mermaid diagram, drawn on the board.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- Notes -->
+<section class="notes" aria-labelledby="notes-title">
+  <h2 id="notes-title">Small things that matter.</h2>
+  <ul class="note-wall">
+    <li class="note n-yellow"><b>Stays on your computer.</b> No account, no server elsewhere. It answers on 127.0.0.1 only and sends nothing anywhere.</li>
+    <li class="note n-mint"><b>Teaches good layout.</b> A skill for Claude Code holds the sizes and colours, and a checker finds text that does not fit or boxes that overlap.</li>
+    <li class="note n-blue"><b>Light and dark.</b> It follows your computer, or you pick one in View, Theme.</li>
+    <li class="note n-pink"><b>Mermaid diagrams</b> are drawn on the board, light or dark.</li>
+    <li class="note n-mint"><b>Draw together.</b> You and your agents share one board, and it updates every two seconds.</li>
+    <li class="note n-yellow"><b>Deleted is not gone.</b> A deleted board waits 30 days before it really goes.</li>
+  </ul>
+</section>
+
+<!-- Install as a path diagram -->
+<section class="install" id="install" aria-labelledby="install-title">
+  <h2 id="install-title">Ready in about five minutes.</h2>
+  <p class="install-sub">You need Claude Code. Then three steps, each leading to the next.</p>
+  <ol class="path">
+    <li class="path-box">
+      <h3>Install the app</h3>
+      <p>Download the file for your computer and open it. <a href="#download">Which file?</a></p>
+    </li>
+    <li class="path-arrow" aria-hidden="true"><svg viewBox="0 0 80 24"><path pathLength="1" d="M2 12H70" class="joint-line"/><path d="M64 5 74 12 64 19" class="joint-tip"/></svg></li>
+    <li class="path-box">
+      <h3>Connect Claude Code</h3>
+      <p>Press <b>Connect Claude Code</b> in the app. Paste its two commands once, in Terminal or PowerShell.</p>
+    </li>
+    <li class="path-arrow" aria-hidden="true"><svg viewBox="0 0 80 24"><path pathLength="1" d="M2 12H70" class="joint-line"/><path d="M64 5 74 12 64 19" class="joint-tip"/></svg></li>
+    <li class="path-box path-box-accent">
+      <h3>Ask a new session</h3>
+      <p>Start a new Claude Code session and say <q>Please draw X on wright-board.</q></p>
+    </li>
+  </ol>
+
+  <details class="commands">
+    <summary>The two commands on a Mac, to read before you paste</summary>
+    <div class="cmd">
+      <pre><code id="cmd1">claude mcp add --scope user wright-board -- '/Applications/Wright Board.app/Contents/Resources/server/wright-board' mcp</code></pre>
+      <button type="button" class="btn btn-small" data-copy="cmd1">Copy</button>
+    </div>
+    <div class="cmd">
+      <pre><code id="cmd2">'/Applications/Wright Board.app/Contents/Resources/server/wright-board' install-skill</code></pre>
+      <button type="button" class="btn btn-small" data-copy="cmd2">Copy</button>
+    </div>
+    <p class="muted">The first lets every Claude Code session draw. The second adds a guide to layouts, sizes and colours. To check, run <code>claude mcp get wright-board</code>; it says Connected. On Windows and Linux, copy the commands from the app.</p>
+  </details>
+</section>
+
+<!-- Download -->
+<section class="download" id="download" aria-labelledby="download-title">
+  <div class="download-head">
+    <h2 id="download-title">Download Wright Board.</h2>
+    <p>Version 1.1.0. Free to use. Pick your computer, then download its file from <b>Assets</b> on the release page.</p>
+  </div>
+  <ul class="systems">
+    <li class="system" data-os="mac">
+      <h3>Mac</h3>
+      <p>Apple silicon, macOS 13 or newer</p>
+      <code>Wright-Board-1.1.0-arm64.dmg</code>
+      <p class="how">Drag it to Applications. The first time, open System Settings, Privacy &amp; Security, and press <b>Open Anyway</b>.</p>
+      <a class="btn btn-solid" href="https://github.com/rafsunsheikh/wright-board-app/releases/latest">Get the Mac app <span class="size">134 MB</span></a>
+    </li>
+    <li class="system" data-os="windows">
+      <h3>Windows</h3>
+      <p>Windows 10 or 11, 64-bit</p>
+      <code>Wright-Board-1.1.0-windows-x64.exe</code>
+      <p class="how">Installs for your user only. If Windows warns you, press <b>More info</b>, then <b>Run anyway</b>.</p>
+      <a class="btn btn-solid" href="https://github.com/rafsunsheikh/wright-board-app/releases/latest">Get the Windows app <span class="size">126 MB</span></a>
+    </li>
+    <li class="system" data-os="linux">
+      <h3>Linux</h3>
+      <p>Ubuntu 22.04, Debian 12, Fedora, 64-bit</p>
+      <code>…-linux-amd64.deb · …-linux-x86_64.rpm</code>
+      <p class="how">Run <code>sudo apt install ./&lt;file&gt;.deb</code> or <code>sudo dnf install ./&lt;file&gt;.rpm</code>.</p>
+      <a class="btn btn-solid" href="https://github.com/rafsunsheikh/wright-board-app/releases/latest">Get the Linux app <span class="size">113 to 125 MB</span></a>
+    </li>
+  </ul>
+  <p class="download-foot">The apps are not registered with Apple or Microsoft yet, which is why the first start needs one extra click. <a href="https://github.com/rafsunsheikh/wright-board-app/releases">All versions</a> · <a href="https://github.com/rafsunsheikh/wright-board-app">The download page on GitHub</a></p>
+</section>
+
+<!-- The name -->
+<section class="name" aria-labelledby="name-title">
+  <svg class="name-diagram" viewBox="0 0 360 160" aria-hidden="true">
+    <rect x="8" y="16" width="96" height="48" rx="8" class="b-box"/>
+    <rect x="8" y="96" width="96" height="48" rx="8" class="b-box"/>
+    <rect x="256" y="56" width="96" height="48" rx="8" class="b-box b-done"/>
+    <path pathLength="1" d="M104 40Q180 40 250 76" class="b-line draw" marker-end="url(#tip)"/>
+    <path pathLength="1" d="M104 120Q180 120 250 86" class="b-line draw" marker-end="url(#tip)"/>
+    <path d="M56 64V92" class="b-line b-dash" marker-end="url(#tip)"/>
+  </svg>
+  <div>
+    <h2 id="name-title">Why “Wright”?</h2>
+    <p>Sewall Wright was the geneticist who invented path diagrams: boxes joined by arrows that show what leads to what. That is most of what goes on a board.</p>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="foot-brand">
+    <svg class="mark" viewBox="100 100 824 824" aria-hidden="true"><use href="#logo-mark"/></svg>
+    <span>Wright Board</span>
+  </div>
+  <p>Free to use. © 2026 rafsunsheikh. All rights reserved. <a href="https://github.com/rafsunsheikh/wright-board-app/blob/main/LICENSE.md">Licence</a></p>
+  <p class="muted">Inter and JetBrains Mono under the SIL Open Font License (<a href="assets/fonts/OFL.txt">text</a>). Claude Code is made by Anthropic; Wright Board is not made by or tied to Anthropic. This page has no trackers and sets no cookies.</p>
+</footer>
+
+<svg class="sprite" width="0" height="0" aria-hidden="true">
+  <symbol id="logo-mark" viewBox="100 100 824 824">
+    <rect x="100" y="100" width="824" height="824" rx="186" fill="#5a65d9"/>
+    <g fill="none" stroke="#fff" stroke-width="36" stroke-linecap="round" stroke-linejoin="round"><path d="M446 364H466Q498 364 498 396V628Q498 660 466 660H446M498 512H626M580 460 632 512 580 564"/></g>
+    <rect x="212" y="260" width="208" height="208" rx="40" fill="#ffd766"/>
+    <rect x="212" y="556" width="208" height="208" rx="40" fill="#8ee0b4"/>
+    <rect x="662" y="404" width="158" height="216" rx="40" fill="#fff"/>
+  </symbol>
+</svg>
+</body>
+</html>
