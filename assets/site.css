@@ -332,6 +332,7 @@ main > section { width: var(--page); margin-inline: auto; }
 /* ---- footer ---- */
 .foot { width: var(--page); margin: 0 auto; padding-block: var(--s-7); border-top: 1px solid var(--border-subtle); display: grid; gap: var(--s-2); font-size: 14px; }
 .foot-brand { display: flex; align-items: center; gap: var(--s-2); font-weight: 650; margin-bottom: var(--s-2); }
+.foot-feedback { font-size: 16px; color: var(--text-primary); margin-bottom: var(--s-2); }
 .foot-brand .mark { width: 24px; height: 24px; }
 
 /* ---- arriving on scroll ---- */

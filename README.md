@@ -13,6 +13,8 @@
   <a href="https://github.com/rafsunsheikh/wright-board-app/releases/latest"><b>Download the latest version</b></a>
   ·
   <a href="https://rafsunsheikh.github.io/wright-board-app/">Website</a>
+  ·
+  <a href="https://forms.gle/BtvWgePFW3Yj8HZLA">Send feedback</a>
 </p>
 
 <p align="center">
@@ -63,8 +65,8 @@ paste them into a terminal once. Then start a new Claude Code session and ask it
 This repository holds the website and the downloads. The source code of Wright Board is
 private.
 
-A private feedback form is coming soon; until then, watch this repository for new
-releases.
+Found a bug, or have an idea? [Send feedback](https://forms.gle/BtvWgePFW3Yj8HZLA). Only the author reads it,
+and it shapes the next versions. Watch this repository to hear about new releases.
 
 ## Licence
 
