@@ -74,6 +74,8 @@
 
   function moveCursor([x, y]) {
     cursor.style.transform = `translate(${x}px, ${y}px)`;
+    // near the right edge the name tag sits on the left of the arrow, so it is never cut off
+    cursor.classList.toggle("flip", x + 150 > 640);
   }
 
   function reset() {

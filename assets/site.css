@@ -219,6 +219,8 @@ main > section { width: var(--page); margin-inline: auto; }
 .cursor-arrow { fill: var(--accent-solid); stroke: #fff; stroke-width: 1.2; stroke-linejoin: round; }
 .cursor-tag { fill: var(--accent-solid); }
 .cursor-name { fill: #fff; font-size: 12px; font-weight: 600; }
+.cursor-tag, .cursor-name { transition: transform 300ms var(--ease-out); }
+.cursor.flip .cursor-tag, .cursor.flip .cursor-name { transform: translateX(-152px); }
 
 .changes { background: var(--surface-panel); border: 1px solid var(--border-default); border-radius: var(--r-card); padding: var(--s-3); align-self: start; box-shadow: var(--shadow-float); min-height: 160px; }
 .changes-head { display: flex; justify-content: space-between; align-items: center; font-size: 13px; font-weight: 600; padding: 0 var(--s-1) var(--s-2); border-bottom: 1px solid var(--border-subtle); }
