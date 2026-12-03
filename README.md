@@ -63,8 +63,8 @@ paste them into a terminal once. Then start a new Claude Code session and ask it
 This repository holds the website and the downloads. The source code of Wright Board is
 private.
 
-Questions and bug reports are welcome in
-[Issues](https://github.com/rafsunsheikh/wright-board-app/issues).
+A private feedback form is coming soon; until then, watch this repository for new
+releases.
 
 ## Licence
 
